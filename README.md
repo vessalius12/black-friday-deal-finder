@@ -1,1 +1,1 @@
-# black-friday-deal-finder
+# Black Friday Deal Finder
